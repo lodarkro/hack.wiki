@@ -1,2 +1,1 @@
-Welcome to the hack wiki!
-check
+_G.Name = "Lodarkro Hub" -- Put You Name Script Here loadstring(Game:HttpGet"https://raw.githubusercontent.com/ImTienNguyenZ/NguyenTienSimpRose/main/NguyenMinhTienLoader")()
